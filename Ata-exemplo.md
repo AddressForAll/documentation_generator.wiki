@@ -1,3 +1,5 @@
+Ver original em http://addressforall.org/urn:lex::ata.ag:2021
+
 ```sh
 prince ata0.html
 pdftk ata0.pdf cat 2-end output ata.pdf
@@ -407,7 +409,7 @@ span.npages {  /* para abertura e finalização */
 		}
 		body { padding-bottom: 3em; }
 		
-		div.onlyPrint { display: none; }		
+		.onlyPrint { display: none; }		
     } /* \screen */
 	
 	@media print {
@@ -418,7 +420,7 @@ span.npages {  /* para abertura e finalização */
 	  }
 	  abbr {text-decoration: none;}
 	  
-	  hr.onlyScreen { display: none; }
+	  .onlyScreen { display: none; }
 	
 	  img {
 		/*width:40%; */
@@ -435,27 +437,27 @@ span.npages {  /* para abertura e finalização */
 
 <body lang="pt-br">
 
-<p style="page-break-after: always">NADA</p>
+<p style="page-break-after: always" class="onlyPrint">NADA</p>
 
 
-<article id="AtaAG" class="carta" itemscope="1" itemtype="http://schema.org/DigitalDocument">
+<article id="AtaAG" class="clausulado" itemscope="1" itemtype="http://schema.org/DigitalDocument">
 
 <main id="ata-ag">
 
 <header>
   <h3 itemprop="alternativeHeadline">Instituto de Tecnologias Geo-Sociais AddressForAll</h3>
+  <p><code>CNPJ 37.997.382/0001-80</code></p>
   <h1 itemprop="name"><span itemprop="keywords">Ata</span> de Assembleia Geral Ordinária</h1>
   <p><code itemprop="identifier">urn:lex:br;sp;sao.paulo:associacao;dns-addressforall.org:<span>ata.ag:2020-12-27</span>~html</code></p>
   
-  <nav>
+  <!--nav>
     <p class="navTit">SUMÁRIO:</p>
-	<!-- ul style="list-style-type: none;" -->
 	<p><a href="#sec0">(introdução)</a></p>
 	<p><a href="#sec1">Aprovação das contas do exercício 2020</a></p>
 	<p><a href="#sec2">Balanço do adiantamento do projeto AddressForAll</a></p>
 	<p><a href="#sec3">Balanço do adiantamento do projeto Primeira Infância</a></p>
 	<p><a href="#sec4">Confirmação dos membros da diretoria</a></p>
-  </nav>
+  </nav -->
 </header>
 
 
@@ -524,7 +526,7 @@ Filipe Rocha, que lidera este projeto, explicou que foi fechado um projeto de pa
   </tr>
  <tr><td colspan="2"></td></tr>
   <tr><td><span class="aname">Filipe Rocha Silva</span><br><small>(secretário da Assembleia e segundo presidente do Instituto)</small></td>
-      <td></td>
+      <td>CPF&nbsp;365.610.158-27</td>
   </tr>
 </tbody></table>
 
